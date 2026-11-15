@@ -1,0 +1,11 @@
+Algorithme tablau_multiplication
+variable i,N: entier
+Début
+ecrire("le nombre N: ")
+lire(n)
+ecrire("le tableau de multiplication pour N est: ")
+    pour i de 1 à 10 faire 
+    ecrireln(i,"×",N,"=",i*N)
+finpour
+
+Fin

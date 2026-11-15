@@ -1,0 +1,11 @@
+Algorithme pair
+variable nombre: entier
+Début
+	ecrire("saisissez un nombre jeune apprenti: ")
+ lire(nombre)
+ si(nombre%2==0) alors 
+ ecrire ("affecter à la protection des villages")
+ sinon
+ ecrire(" envoyé en mission d'assaut en solo'")
+finsi
+Fin

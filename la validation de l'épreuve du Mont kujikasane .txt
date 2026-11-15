@@ -1,0 +1,14 @@
+Algorithme heure_entrainement
+variable i,N,somme: entier
+Début
+repeter
+	ecrire("saisissez le nombre de jours d'entrainement:")
+	lire(N)
+	jusqua(N>0)
+	si (N<0) alors
+		   affiche("erreur")
+	finsi
+	i←24
+	somme<-i*N
+	ecrire("le jeune apprenti a fait ="  ,i*N,"heure")
+Fin

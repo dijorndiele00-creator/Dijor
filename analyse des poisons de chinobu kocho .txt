@@ -1,0 +1,18 @@
+Algorithme nombre_premièr
+variable N,ND,d: entier 
+Début
+repeter 
+ecrire("saisissez un nombre N: ")
+lire(N)
+jusqua N>1
+ND<-0 
+pour d<-1 à N faire
+   si (N mod d = 0) alors
+          ND <- ND + 1
+   finsi
+finpour
+		si ND= 2 ALORS
+				    ECRireln(N, "est un nombre premièr") Sinon 
+				    ecrireln(N, "n'est pas un nombre premièr")
+		finsi    
+Fin

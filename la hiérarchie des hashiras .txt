@@ -1,0 +1,22 @@
+Algorithme profondeur 
+variable a,b,c: entier
+Début
+	écrire("saisissez le nombre du profondeur a: ")
+	lire(a)
+	écrire("saisissez le nombre du profondeur b: ")
+	lire(b)
+	ecrire("saisissez le nombre du profondeur c: ")
+	lire(c)
+si(a>b et a>c) 
+alors
+ecrire("le profondeur a est plus grand ")
+finsi
+si (b>a et b>c)
+    alors 
+    ecrire("le profondeur b le plus fort '")
+finsi
+si(c>a et c>b)
+alors
+ecrire("le profondeur c est le plus fort ")
+finsi
+Fin

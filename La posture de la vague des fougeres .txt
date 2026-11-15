@@ -1,0 +1,13 @@
+Algorithme inverse 
+variable n,chff, ivs: entier
+Début
+	ecrire("entre le nombre n:  ")
+	lire(n)
+	ivs<-0
+	tantque n>0 faire
+		    chff<-n%10
+		    ivs<-ivs*10 + chff
+		    n<- n/10
+	fintantque
+	ecrire("le nombre inversé est: ", ivs)
+Fin

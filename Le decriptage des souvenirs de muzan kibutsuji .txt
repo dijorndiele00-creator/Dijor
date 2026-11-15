@@ -1,0 +1,13 @@
+Algorithme le_triangle 
+variable H,i,j,k: entier
+Début
+	ecrire("entre la hauteur H: ") 
+	lire(H)
+	pour i<-1 à H faire
+		    pour j <- 1 à i faire
+		 
+		    ecrire("*")
+	finpour
+		   ecrireln("  ") 
+	finpour
+Fin

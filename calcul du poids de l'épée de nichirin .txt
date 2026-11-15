@@ -1,0 +1,19 @@
+Algorithme factoriel_entier_positif
+Variable
+	n: entier
+Fonction fact(n: entier): entier
+Début
+	si (n <= 1) alors
+		retourner 1
+	sinon
+		retourner n*fact(n - 1)
+	finsi
+Fin
+
+Début
+repeter
+	écrire('Entrez un nombre  n positif : ')
+	lire(n)
+	jusqua(n>=0)
+	écrire(n, '! = ', fact(n))
+Fin
