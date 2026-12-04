@@ -1,0 +1,67 @@
+ALGORITHME Delestage_Final
+VARIABLES
+    noms: tableau [1..6] de Chaine 
+    puissance: tableau[1..6] de reels
+    debut_del: tableau[1..6]  de reels
+    fin_del: tableau[1..6] de reels
+    cumul: tableau[1..6] de reels
+    heure : Entier
+    total_del : Entier
+    i : Entier
+DEBUT
+    noms[1] <- "Lumumba"
+    noms[2] <- "Mvou-Mvou"
+    noms[3] <- "Tié-Tié"
+    noms[4] <- "Loandjili"
+    noms[5] <- "Mongo-Mpoukou"
+    noms[6] <- "Ngoyo"
+
+    puissance[1] <- 32
+    puissance[2] <- 28
+    puissance[3] <- 24
+    puissance[4] <- 26
+    puissance[5] <- 14
+    puissance[6] <- 16
+
+    debut_del[1] <- 0
+    fin_del[1] <- 3
+    debut_del[2] <- 3
+    fin_del[2] <- 6
+    debut_del[3] <- 6
+    fin_del[3] <- 9
+    debut_del[4] <- 9
+    fin_del[4] <- 12
+    debut_del[5] <- 12
+    fin_del[5] <- 15
+    debut_del[6] <- 15
+    fin_del[6] <- 18
+
+    cumul[1] <- 3
+    cumul[2] <- 3
+    cumul[3] <- 3
+    cumul[4] <- 3
+    cumul[5] <- 3
+    cumul[6] <- 3
+
+    total_del <- 0
+    Pour i de 1 à 6 Faire
+        total_del <- total_del + cumul[i]
+    FinPour
+
+    Si total_del >= 24 Alors
+        Ecrire("ERREUR : Total = ", total_del, "h, supérieur à 24h")
+    Sinon
+        Ecrire("OK : Total = ", total_del, "h, inférieur à 24h")
+    FinSi
+
+    ecrire("Saisissez l'heure (0 à 23) :  " )
+    lire(heure)
+
+    Pour i de 1 à 6 Faire
+        Si heure >= debut_del[i] Et heure < fin_del[i] Alors
+            Ecrireln(noms[i], " - ", puissance[i], " MW , A Le Délestage de ", debut_del[i], "h à ", fin_del[i], "h")
+        Sinon
+            Ecrireln(noms[i], " - ", puissance[i], " MW, A Le Courant de ", fin_del[i], "h à ", debut_del[i], "h")
+        FinSi
+    FinPour
+FIN
